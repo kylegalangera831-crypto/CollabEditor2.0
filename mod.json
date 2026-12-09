@@ -1,0 +1,57 @@
+{
+	"geode": "4.4.0",
+	"gd": {
+		"win": "*",
+		"android": "*",
+		"mac": "*",
+		"ios": "*"
+	},
+	"version": "v1.0.0",
+	"id": "spike.collabeditor",
+	"name": "CollabEditor",
+	"developer": "Spike",
+	"description": "Build levels together in real time. Share a private invite code, approve who joins, and see everyone's cursor and screen live while you edit. Includes in-editor chat and works on any private server.",
+	"repository": "https://github.com/YOUR-NAME/collab-editor",
+	"tags": ["editor", "online", "utility"],
+	"settings": {
+		"server-url": {
+			"type": "string",
+			"name": "Relay server URL",
+			"description": "The Live Collab relay server everyone in the session uses (see /server in the repo). Not your GD server, so it works with RGDPS and any private server.",
+			"default": "http://localhost:8080"
+		},
+		"display-name": {
+			"type": "string",
+			"name": "Display name",
+			"description": "Name other collaborators see. Leave empty to use your GD account name.",
+			"default": ""
+		},
+		"show-outlines": {
+			"type": "bool",
+			"name": "Show screen outlines",
+			"description": "Draw a box showing what each collaborator is currently looking at.",
+			"default": true
+		},
+		"show-cursors": {
+			"type": "bool",
+			"name": "Show cursors",
+			"description": "Show collaborators' cursor with name and position, only while they are using one.",
+			"default": true
+		},
+		"show-popups": {
+			"type": "bool",
+			"name": "Show +/- popups",
+			"description": "Small floating text when someone places or deletes an object.",
+			"default": true
+		},
+		"sync-interval": {
+			"type": "float",
+			"name": "Sync interval (seconds)",
+			"description": "Lower = faster updates, more network traffic.",
+			"default": 0.15,
+			"min": 0.05,
+			"max": 1.0,
+			"control": { "slider": true }
+		}
+	}
+}
