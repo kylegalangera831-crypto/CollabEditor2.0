@@ -1,0 +1,9 @@
+{
+  "name": "live-collab-relay",
+  "version": "1.0.0",
+  "description": "Relay server for the Live Collab Editor Geode mod",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" },
+  "license": "MIT"
+}
